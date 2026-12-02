@@ -2,7 +2,7 @@
 
 This repository contains the code accompanying the paper:
 
-> **Joint Learning of Models and Probabilistic Invariant Sets for Linear Stochastic Systems**  
+> [**Joint Learning of Models and Probabilistic Invariant Sets for Linear Stochastic Systems**](https://www.sciencedirect.com/science/article/pii/S2468601826001033?via%3Dihub)  
 > Manas Mejari, Sampath Kumar Mulagaleti, Milad Banitalebi Dehkordi, Alberto Bemporad, Dario Piga  
 > *21st IFAC Symposium on System Identification (SYSID2027) and IFAC-JSC, 2026* (accepted)
 
